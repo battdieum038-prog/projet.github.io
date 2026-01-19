@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Site Personnel - TP Informatique</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; margin: 40px; background-color: #f0f2f5; color: #333; }
+        h1, h2 { color: #2c3e50; text-align: center; border-bottom: 2px solid #e67e; padding-bottom: 10px; }
+        
+        /* SECTION IDENTITÉ - Le style "Carte" */
+        .identity-card { 
+            background: white; 
+            border-left: 5px solid #e67e; 
+            border-right: 5px solid #e67e;
+            padding: 20px; 
+            border-radius: 50px; 
+            max-width: 600px; 
+            margin: 20px auto 40px auto; 
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .identity-card p { margin: 5px 0; font-size: 1.1em; }
+        .identity-card strong { color: #e67e; min-width: 100px; display: inline-block; }
+
+        /* Conteneur de la galerie */
+        .biographie-container { display: flex; flex-direction: column; gap: 30px; max-width: 900px; margin:0 auto 50px auto; }
+
+        /* Chaque bloc Photo + Texte */
+        .bio-card { display: flex; align-items: center; background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); transition: transform 0.3s; }
+        .bio-card img { width: 180px; height: 180px; object-fit: cover; border-radius: 10%; border: 1px solid #e67e; margin-right: 30px; }
+
+        .bio-text { flex: 1; }
+        .bio-text h3 { margin-top: 0; color: #e67e; }
+
+        /* Tableau */
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; background: white; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background-color: #e67e; color: black; }
+        tr:nth-child(even) { background-color: #f9f9f9; }
+
+        @media (max-width: 600px) {
+            .bio-card { flex-direction: column; text-align: center; }
+            .bio-card img { margin-right: 0; margin-bottom: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Bienvenue sur mon site web</h1>
+    <div class="identity-card">
+        <h2>Fiche d'identité</h2>
+        <p><strong>Nom :</strong> KATAMBWA</p>
+         <p><strong>Postnom :</strong> KAZADI</p>
+        <p><strong>Prénom :</strong>Dimercia</p>
+        <p><strong>promotion: </strong>PREPARATOIRE ESI</p>
+    <h2>Ma progression en Images</h2>
+    
+    <div class="biographie-container">
+        <div class="bio-card">
+            <img src="Image/WhatsApp Image 2026-01-16 at 13.48.38.jpeg" alt="Moi à 3 ans">
+              <div class="bio-text">
+                <h3>Souvenir d'Enfance </h3>
+                <p>"A l'epoque de mes 3ans inconscient et ignorantque j'etais je me suis senti contraint d'aller chez mes ascendants: grand frère grande soeur ainsi mes parents de sorte que je puisse obtenir des resenseignements, ilàààààààs m'ont dit qu'a mes 3 ans j'etais curieux de tous c'est ici que mes premiers pats dans l'apprentissage ont commencee j'aimais deja explorer mon environnement c'est ce qui a posee les bases de ma passion actuelle"</p>
+            </div>
+        </div>
+
+        <div class="bio-card">
+            <img src="Image/WhatsApp Image 2026-01-16 at 13.24.15.jpeg" alt="Moi a un age un peu plus avancée">
+            <div class="bio-text">
+                <h3>Mon cursus scolaire</h3>
+                <p>"une autre facette de mes 3ans entre les rires et les insouciances je developpais deja une qualite que j'utilise aujourd'hui dans mes projets scientifiques"</p>
+            </div>
+        </div>
+        <div class="bio-card">
+            <img src="Image/WhatsApp Image 2026-01-16 at 13.04.18.jpeg" alt="Moi a un age un peu plus avancée">
+            <div class="bio-text">
+                <h3>Mon environnement</h3>
+                <p>"aujourd'hui je suis etudiant passionnee par les nouvelles technologies mon parcours m'a mennee a l'universite de lubumbashi ou j'apprend a developper mes idees et je les rends concret"</p>
+            </div>
+        </div>
+
+        <div class="bio-card">
+            <img src="Image/WhatsApp Image 2026-01-16 at 12.30.19.jpeg" alt="Moi à l'age de 14ans">
+            <div class="bio-text">
+                <h3>Epreuve de ma vie</h3>
+                <p>pour mon parcours estudiantin je suis determinee a etudiee avec tout mon zele pour enfin utile un jour dans la societe et devenir une grande personnalite"</p>
+            </div>
+        </div>
+
+        
+    </div>
+
+    <hr>
+
+    <h2>Mon tableau de 16 lignes et 4 Colonnes</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Colonne 1</th>
+                <th>Colonne 2</th>
+                <th>Colonne 3</th>
+                <th>Colonne 4</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>Ligne1</td><td></td><td></td><td></td></tr>
+            <tr><td>Ligne2</td><td></td><td></td><td></td></tr>
+            <tr><td>Ligne3</td><td></td><td></td><td></td></tr>
+            <tr><td>Ligne4</td><td></td><td></td><td></td></tr>
+            <tr><td>Ligne5</td><td></td><td></td><td></td></tr>
+            <tr><td>Ligne6</td><td></td><td></td><td> </td></tr>
+            <tr><td>Ligne7</td><td></td><td></td><td></td></tr>
+            <tr><td>Ligne8</td><td></td><td></td><td></td></tr>
+            <tr><td>Ligne9</td><td></td><td></td><td></td></tr>
+            <tr><td>Ligne10</td><td></td><td></td></td><td></tr>
+            <tr><td>Ligne11</td><td></td></td><td></td><td></tr>
+            <tr><td>Ligne12</td><td></td><td></td><td></td></tr>
+            <tr><td>Ligne13</td><td></td><td></td><td></td></tr>
+            <tr><td>Ligne14</td><td></td><td></td><td></td></tr>
+            <tr><td>Ligne15</td><td></td><td></td><td></td></tr>
+            <tr><td>Ligne16</td><td></td><td></td><td></td></tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
+
+
